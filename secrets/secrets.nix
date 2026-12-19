@@ -13,4 +13,5 @@ in {
   "freshrss-password.age".publicKeys       = users ++ [ liberator ];
   "bookorbit-secrets.age".publicKeys       = users ++ [ liberator ];
   "openrouter-api-key.age".publicKeys = users ++ [ geeker parted ];
+  "deepgram-api-key.age".publicKeys = users ++ [ geeker parted ];
 }

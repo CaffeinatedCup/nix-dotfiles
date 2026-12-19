@@ -32,6 +32,11 @@
     owner = "zack";
   };
 
+  age.secrets.deepgram-api-key = {
+    file = ../../secrets/deepgram-api-key.age;
+    owner = "zack";
+  };
+
   #Allows for cross compiling
   boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
 

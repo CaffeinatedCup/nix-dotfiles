@@ -24,6 +24,7 @@
 
   home.packages = with pkgs; [
     # web browsers
+    chromium
     brave
     (inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
       makeWrapperArgs = (old.makeWrapperArgs or [ ]) ++ [
