@@ -56,6 +56,8 @@
 
     fi
       export EDITOR=nvim
+      # Deepgram STT for pi extensions/dictate.ts (push-to-talk, alt+m)
+      export DEEPGRAM_API_KEY="$(cat /run/agenix/deepgram-api-key)"
     '';
     };
 
