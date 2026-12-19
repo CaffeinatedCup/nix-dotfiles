@@ -800,11 +800,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1794536752,
-        "narHash": "sha256-TuPyKXdUxGm/cJO5Ai3UnTu+ff0jgTs1KoYVpYVMXbA=",
+        "lastModified": 1797641784,
+        "narHash": "sha256-QHzh7fDIYsZLGj2W3Y2UDjGab+rTsxp+hV+apfmvPfw=",
         "owner": "CaffeinatedCup",
         "repo": "pi-config",
-        "rev": "654ee349cb13bea87a996f0312118b335a8cad56",
+        "rev": "df30658765c70815c31189ad938ffd1393d0b984",
         "type": "github"
       },
       "original": {
